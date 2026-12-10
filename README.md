@@ -13,19 +13,7 @@ A modular Model Context Protocol (MCP) prototype that connects an AI assistant t
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    A[Claude Desktop] <--> W[Weather MCP Server]
-    A <--> Q[Air Quality MCP Server]
-    A <--> S[Smart Home Controller]
-    W <--> API[WeatherAPI]
-    W --> D[(DuckDB)]
-    D --> Q
-    Q --> C[(CSV)]
-    D --> S
-    C --> S
-    S --> H[Simulated devices]
-```
+![MCP system architecture](architecture.png)
 
 | Server | Responsibilities |
 | --- | --- |
