@@ -76,6 +76,15 @@ The prototype uses PM2.5, forecast rain probability, outdoor temperature, humidi
 - Dependency versions and live API integration have not been retested for this publication package.
 - Original report and slides are not included pending a review of screenshots for credentials and personal paths.
 
+## Documentation
+
+The following documents provide a comprehensive overview
+of the project, including its architecture, implementation,
+methodology and experimental results.
+
+- [Technical Report (PDF)](docs/technical_report.pdf)
+- [Project Presentation (PowerPoint)](docs/presentation.pptx)
+
 ## Author
 
 Mariateresa Avagliano — University of Salerno. Academic project, 2025–2026.
