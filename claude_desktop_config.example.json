@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "weather_server": {
+      "command": "C:/path/to/project/.venv/Scripts/python.exe",
+      "args": [
+        "C:/path/to/project/weather_server.py"
+      ]
+    },
+    "air_quality_server": {
+      "command": "C:/path/to/project/.venv/Scripts/python.exe",
+      "args": [
+        "C:/path/to/project/air_quality_server.py"
+      ]
+    },
+    "smart_home_controller_server": {
+      "command": "C:/path/to/project/.venv/Scripts/python.exe",
+      "args": [
+        "C:/path/to/project/smart_home_controller_server.py"
+      ]
+    }
+  }
+}
