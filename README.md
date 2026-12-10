@@ -40,7 +40,7 @@ The project explores how an AI assistant can combine heterogeneous data sources 
 
 ## Architecture
 
-![MCP system architecture](architecture.png)
+![MCP system architecture](mcp_architecture.png)
 
 *Original project architecture diagram.*
 
